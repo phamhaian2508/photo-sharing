@@ -1,0 +1,82 @@
+.user-photos-container {
+  padding: 10px;
+}
+
+.photo-container {
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.photo-wrapper {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.photo-image {
+  max-width: 100%;
+  max-height: 400px;
+  border-radius: 8px;
+}
+
+.divider {
+  margin: 15px 0;
+}
+
+/* phần comment */
+.comment-container {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+}
+
+.comment-author {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.comment-meta {
+  font-weight: bold;
+  color: #444;
+}
+
+.comment-user {
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.comment-content {
+  margin-left: 12px;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.no-comment {
+  font-style: italic;
+  color: #888;
+}
+
+.comment-area {
+  width: 100%;
+  min-height: 100px;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 16px;
+  resize: vertical;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  outline: none;
+}
+
+.btn-send {
+  background-color: #1976d2;
+  color: white;
+  padding: 8px 22px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-send:hover {
+  background-color: blue;
+}
